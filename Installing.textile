@@ -4,7 +4,7 @@ h2. Requirements
 * rails 2.3.5
 * rake
 * GeoIP-devel - development headers for GeoIP a C library
-* redis 1.2.X (once installed simply run the redis-server executeable)
+* redis 2.0.X (once installed simply run the redis-server executeable)
 * mysql-devel
 * ImageMagick
 
