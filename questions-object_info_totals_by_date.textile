@@ -1,0 +1,18 @@
+*Description:*  Get number of various types of events per day for a single question
+*Format:* XML
+*URL:* GET /questions/7/object_info_totals_by_date.xml?object_type=votes
+*Parameters:*
+* *object_type:* required, string = "votes" | "skips" | "user_submitted_ideas" | "user_sessions" | "appearances_by_creation_date": Indicates what type of event to count
+
+*Returns:*
+Hash of date / integer pairs
+
+bc. <?xml version="1.0" encoding="UTF-8"?>
+<hash>
+  <2010-07-02 type="integer">10</2010-07-02>
+</hash>
+
+*Notes:*
+* Nil object error when object_type not provided
+* Appearance_by_creation_date throws nil object error
+* Rename appearance_by_creation_date?
