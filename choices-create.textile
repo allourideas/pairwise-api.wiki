@@ -37,6 +37,4 @@ bc. <?xml version="1.0" encoding="UTF-8"?>
 </choice>
 
 *Notes:*
-* As far as I could tell, data and local_identifier were the only attributes that made sense to set
-* Probably lots of unused attributes.  Go back and check.
-* Same problem as with question: many of the available attributes shouldn't be set manually.  Didn't have time to test effects of all of them, but I'm sure a few could put the database in an inconsistent state
+* _none_
