@@ -1,0 +1,10 @@
+*Description:* Update a choice object
+*Format:* XML
+*URL:* PUT /questions/7/choices/15.xml?choice%5Bdata%5D=text
+*Parameters:*
+* *choice:* required, hash: Hash of choice attributes to update
+
+*Returns:* _nil_
+
+*Notes:*
+* _none_
