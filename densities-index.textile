@@ -1,0 +1,47 @@
+*Description:* Get ratio of appearances to total prompts of each type (seed-seed, seed-nonseed, etc.)
+*Format:* XML
+*URL:* GET /densities.xml?question_id=7
+*Parameters:*
+* *question_id:* optional, int: Get densities only for a specific question
+
+*Returns:*
+Array of density objects
+
+bc. <?xml version="1.0" encoding="UTF-8"?>
+<densities type="array">
+  <density>
+    <created-at type="datetime">2010-07-06T22:35:31+00:00</created-at>
+    <id type="integer">1</id>
+    <prompt-type>seed_seed</prompt-type>
+    <question-id type="integer">7</question-id>
+    <updated-at type="datetime">2010-07-06T22:35:31+00:00</updated-at>
+    <value type="float">2.33333</value>
+  </density>
+  <density>
+    <created-at type="datetime">2010-07-06T22:35:31+00:00</created-at>
+    <id type="integer">2</id>
+    <prompt-type>seed_nonseed</prompt-type>
+    <question-id type="integer">7</question-id>
+    <updated-at type="datetime">2010-07-06T22:35:31+00:00</updated-at>
+    <value type="float" nil="true"></value>
+  </density>
+  <density>
+    <created-at type="datetime">2010-07-06T22:35:31+00:00</created-at>
+    <id type="integer">3</id>
+    <prompt-type>nonseed_seed</prompt-type>
+    <question-id type="integer">7</question-id>
+    <updated-at type="datetime">2010-07-06T22:35:31+00:00</updated-at>
+    <value type="float">0.0</value>
+  </density>
+  <density>
+    <created-at type="datetime">2010-07-06T22:35:31+00:00</created-at>
+    <id type="integer">4</id>
+    <prompt-type>nonseed_nonseed</prompt-type>
+    <question-id type="integer">7</question-id>
+    <updated-at type="datetime">2010-07-06T22:35:31+00:00</updated-at>
+    <value type="float" nil="true"></value>
+  </density>
+</densities>
+
+*Notes:*
+* _none_
