@@ -37,4 +37,5 @@ bc. <?xml version="1.0" encoding="UTF-8"?>
 </choice>
 
 *Notes:*
-* _none_
+* need to make choice hash optional
+* what is items-id?
