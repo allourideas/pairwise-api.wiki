@@ -31,4 +31,4 @@ bc. <?xml version="1.0" encoding="UTF-8"?>
 </choice>
 
 *Notes:*
-* JSON version does not have wins-plus-losses field, instead returns object with extra "data" attribute!
+* _none_
