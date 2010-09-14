@@ -11,7 +11,7 @@ Make sure you have git installed, then fetch and configure the client.  The foll
 
 Now enter the email address and password you used to create your API account in @sample-pairwise-video-client/config/environments/development.rb@:
 
-<pre><code>API_HOST = "http://api.pairwise.org"
+<pre><code>API_HOST = "http://api.allourideas.org"
 PAIRWISE_USERNAME = "API_USER_EMAIL"
 PAIRWISE_PASSWORD = "API_USER_PASSWORD"
 </code></pre>
