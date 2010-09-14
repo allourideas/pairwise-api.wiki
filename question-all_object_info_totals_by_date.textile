@@ -1,0 +1,16 @@
+*Description:* Get number of votes, user_submitted_ideas, or user_sessions per day, according to time reported by pairwise server.
+*Format:* XML
+*URL:* GET /questions/all_object_info_totals_by_date.xml?object_type=user_sessions
+*Parameters:*
+* *object_type:* required, string = "votes" || "user_submitted_ideas" || "user_sessions": Indicates which totals to return
+
+*Returns:*
+Hash of date/integer pairs
+
+bc. <?xml version="1.0" encoding="UTF-8"?>
+<hash>
+  <2010-07-02 type="integer">10</2010-07-02>
+</hash>
+
+*Notes:*
+* Missing template errors when object_type not provided
