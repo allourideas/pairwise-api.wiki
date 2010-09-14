@@ -12,7 +12,7 @@ h2. Questions
 * [[questions/export]]
 * [[questions/show]]
 * [[questions/update]]
-* [[questions/all_object_info_totals_by_date]]
+* [[question/all_object_info_totals_by_date]]
 * [[questions/object_info_totals_by_date]]
 
 h2. Choices
