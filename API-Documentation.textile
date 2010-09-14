@@ -1,0 +1,33 @@
+h2. Prompts
+
+* [[Prompts#show]]
+* [[Prompts#skip]]
+* [[Prompts#vote]]
+
+h2. Questions
+
+* [[Questions#index]]
+* [[Questions#new]]
+* [[Questions#create]]
+* [[Questions#export]]
+* [[Questions#show]]
+* [[Questions#update]]
+* [[Questions#all_object_info_totals_by_date]]
+* [[Questions#object_info_totals_by_date]]
+
+h2. Choices
+
+* [[Choices#create]]
+* [[Choices#flag]]
+* [[Choices#index]]
+* [[Choices#show]]
+* [[Choices#update]]
+
+h2. Visitors
+
+* [[Visitors#index]]
+
+h2. Densities  
+
+[experimental*]
+* [[Densities#index]]
