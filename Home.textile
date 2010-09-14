@@ -3,4 +3,4 @@ Welcome to the pairwise-api wiki!
 Welcome to the pairwise-api wiki!
 
 * [[Getting Started]]
-* [[API Documentation]
+* [[API Documentation]]
