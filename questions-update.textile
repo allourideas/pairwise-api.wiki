@@ -4,20 +4,16 @@
 *Parameters:*
 * *question:* required, hash: Contains any attributes of the question object that you wish to set
 ** *active:* optional, bool: Whether the question is active (visible, usable)
-** *choices_count:* optional, int: Total number of choices associated with this question. Should not be updated manually.
 ** *created_at:* optional, string: When the question was created. eg. "2010-07-01 23:48:00"
 ** *creator_id:* optional, int: ID of visitor that created the question
-** *inactive_choices_count:* optional, int: Number of inactive choices.  Should not be updated manually.
 ** *information:* optional, string: Optional extra information provided at question creation
 ** *it_should_autoactivate_ideas:* optional, bool: Whether user-submitted ideas should be automatically activated
 ** *local_identifier:* optional, string: Extra identifier used by client
 ** *name:* optional, string: Human-readable name of question
-** *prompts_count:* optional, int: Number of possible prompts.  This should not be updated manually.
 ** *site_id:* optional, int: API user ID
 ** *tracking:* optional, string: Space for extra information stored by client
 ** *updated_at:* optional, string: When the question was last modified.  eg. "2010-07-06 12:01:19"
 ** *uses_catchup:* optional, bool: Whether the question uses the catchup algorithm for selecting prompts
-** *votes_count:* optional, int: Number of votes submitted for the question
 
 *Returns:*
 _nil_
