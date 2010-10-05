@@ -1,6 +1,6 @@
 h2. Prompts 
 
-h3. A *prompt* is a set of *choices*.  For example, if the *question* is "Which do you want more?", an example prompt would be "free ice cream" vs. "free beer."
+h3. A _prompt_ is a set of _choices_.  For example, if the _question_ is "Which do you want more?", an example prompt would be "free ice cream" vs. "free beer."
 
 * [[prompts/show]]
 * [[prompts/skip]]
