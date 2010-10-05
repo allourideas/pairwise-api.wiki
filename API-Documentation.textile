@@ -8,7 +8,7 @@ h3. A _prompt_ is a set of _choices_.  For example, if the _question_ is "Which 
 
 h2. Questions
 
-h3. A *question* refers to an entire idea marketplace.  For example, when someone creates a *question* they are creating an idea marketplace which is made of *choices* and *votes*.
+h3. A _question_ refers to an entire idea marketplace.  For example, when someone creates a _question_ they are creating an idea marketplace which is made of _choices_ and _votes_.
 
 * [[questions/index]]
 * [[questions/new]]
@@ -21,7 +21,7 @@ h3. A *question* refers to an entire idea marketplace.  For example, when someon
 
 h2. Choices
 
-h3. A *choice* is one of the ideas that people are choosing between.  Examples of choices are: "free ice cream", "free beer", "better professors".
+h3. A _choice_ is one of the items that people are choosing between.  Examples of choices are: "free ice cream", "free beer", "better professors".  _Choices_ could also be defined by pictures, videos, or sound files.
 
 * [[choices/create]]
 * [[choices/flag]]
@@ -31,9 +31,13 @@ h3. A *choice* is one of the ideas that people are choosing between.  Examples o
 
 h2. Visitors
 
+h3. A _visitor_ is someone who visits a _question_.
+
 * [[visitors/index]]
 
 h2. Densities
+
+h3. These produces graphs about the patterns of prompts that have been voted on.  These are experimental and you probably don't want to use them now.
 
 [experimental*]
 * [[densities/index]]
