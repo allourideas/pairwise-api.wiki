@@ -1,10 +1,12 @@
-h2. Prompts
+h2. Prompts 
+A *prompt* is a set of *choices*.  For example, if the *question* is "Which do you want more?", an example prompt would be "free ice cream" vs. "free beer."
 
 * [[prompts/show]]
 * [[prompts/skip]]
 * [[prompts/vote]]
 
 h2. Questions
+A *question* refers to an entire idea marketplace.  For example, when someone creates a *question* they are creating an idea marketplace which is made of *choices* and *votes*.
 
 * [[questions/index]]
 * [[questions/new]]
@@ -16,6 +18,7 @@ h2. Questions
 * [[questions/object_info_totals_by_date]]
 
 h2. Choices
+A *choice* is one of the ideas that people are choosing between.  Examples of choices are: "free ice cream", "free beer", "better professors".
 
 * [[choices/create]]
 * [[choices/flag]]
