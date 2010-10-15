@@ -1,3 +1,13 @@
+h2. Requirements
+* ruby >= 1.8.7
+* RubyGems >= 1.3.7
+* rails 2.3.5
+* rake
+* GeoIP-devel - development headers for GeoIP a C library
+* redis 1.2.X (once installed simply run the redis-server executeable)
+* mysql-devel
+* ImageMagick
+
 h2. Install all the necessary gems
 
 There are a bunch of gems that we depend on to run the server. 
@@ -12,35 +22,7 @@ cd ../pairwise-api
 </code>
 </pre>
 
-
-In practice, this rake task is a little flakey and may not install all
-the required gems. To the best of my knowledge, the following are the
-gems required to run our code. If you have problems starting the
-server (as described below), make sure all of the following gems shows
-up when you do 'gem list' on your machine. 
-
-activemerchant 1.4.2
-ambethia-smtp-tls 1.1.2
-aws-s3 0.6.2
-crack 0.1.4
-delayed_job 2.0.2
-ezmobius-redis-rb 0.1
-fastercsv 1.5.1
-friendly_id 2.2.5
-geoip_city 0.2.0
-geokit 1.5.0
-haml 2.2.17
-i18n 0.3.6
-jodosha-redis-store 0.3.6
-josevalim-inherited_resources 0.9.1
-justinfrench-formtastic 0.2.2
-paperclip 2.3.1.1
-rails 2.3.5
-redis 0.1.2
-rubaidh-google_analytics 1.1.4
-sax-machine 0.0.14
-thoughtbot-clearance 0.8.2
-yfactorial-utility_scopes 0.2.2
+Some gems may require that native extensions be built.  These native extensions may require you to install additional libraries.  I've tried to enumerate them above in the requirements  (e.g., GeoIP-devel, mysql-devel, etc.).
 
 You may first have to install the redis-store and fastercsv gems manually. Try
 
@@ -71,8 +53,9 @@ host: localhost
 user: root
 password: my_password
 
-Create the database with rake db:create and then rake db:migrate. Repeat these steps
-for config/database.yml in the pairwise-api directory.
+Create the database with <code>rake db:create</code> and then <code>rake db:schema:load</code>.
+
+Repeat these steps for config/database.yml in the pairwise-api directory.
 
 h2. Start up the servers.
 
@@ -105,9 +88,7 @@ question, it will probably error out.
 h2. Create an authorized 'allourideas' user on the pairwise site.
 
 Since the pairwise api server authenticates each request we make to
-it, we'll need to create an allourideas user on the pairwise site. By
-the time you all get to this, I may have written a rake task to make
-this easier, but if you don't hear from me, just do the following
+it, we'll need to create an allourideas user on the pairwise site. 
 <pre>
 <code>
 cd pairwise-api
@@ -145,16 +126,11 @@ http://localhost:3001/questions/new and create your own question. Once
 you've created a question, verify that voting and other site
 functionality work as expected.
 
-Phew! I think that's it, but like I said earlier, it has been some
-time since I've gone through this process so I may have left a step
-out. If you run into problems at any step of the way, don't hesitate
-to send me an email or an IM (I'm usually on gchat at
-dkapadia@gmail.com).
 
 h1. Setting Up a Testing Environment
 
 h2. Pairwise
-* First, make sure that the database exists <code>mysqladmin -u root -p create pairwise_test</code>
+* First, make sure that the database exists <code>RAILS_ENV=test rake db:create</code>
 * Then copy the dev. schema to the testing database <code>rake db:test:prepare</code>
 * Although the rspec gem provides an executable, under debian testing I also needed to install the librspec-ruby package <code>aptitude install librspec-ruby</code>
 * Rspec will complain about a missing source file unless you have this gem <code>gem install rspec-rails</code>.
@@ -162,8 +138,8 @@ h2. Pairwise
 * in your pairwise directory, run <code>spec spec/</code>
 
 h2. allourideas
-* Setup test database: <code>rake db:test:load; rake db:test:prepare</code>
-* You'll likely need to install a slew of ruby gems for testing.  Try running tests (see below), view errors, install missing gems, etc.  You may need to install selenium to run the cucumber tests.
+* Setup test database: <code>RAILS_ENV=test rake db:create; rake db:test:load; rake db:test:prepare</code>
+* Install required gems: <code>RAILS_ENV=test rake gems:install</code>
 * You'll need a pairwise server running on port 4000.  The test pairwise server, should have the authorized user that the tests use (see above for the command to create that).  Check PAIRWISE_USERNAME and PAIRWISE_PASSWORD in config/environments/test.rb to see which user / pass that the tests user.
 * Running tests all: <code>./script/cucumber --no-profile</code>
 * Running a specific feature: <code>./script/cucumber --no-profile --require features --require lib features/photocracy/crossfade_voting.feature</code>
