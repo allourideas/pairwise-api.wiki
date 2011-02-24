@@ -39,7 +39,7 @@ The API was written to be used with "ActiveResource":http://api.rubyonrails.org/
 
 <pre><code>#/app/models/question.rb
 class Question < ActiveResource::Base
-   self.site = API_URL
+   self.site = API_HOST
    self.user = API_USER_EMAIL
    self.password = API_USER_PASSWORD
    attr_accessor :name, :question_text, :ideas, :url, :information, :email, :password
