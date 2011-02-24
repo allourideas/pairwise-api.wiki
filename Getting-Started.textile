@@ -42,14 +42,16 @@ class Question < ActiveResource::Base
    self.site = API_URL
    self.user = API_USER_EMAIL
    self.password = API_USER_PASSWORD
+   attr_accessor :name, :question_text, :ideas, :url, :information, :email, :password
 end
 </code></pre>
 
 <pre><code>#/app/models/prompt.rb
 class Prompt < ActiveResource::Base
-   self.site = API_URL>/questions/:question_id/"
+   self.site = "#{API_HOST}/questions/:question_id/"
    self.user = API_USER_EMAIL
    self.password = API_USER_PASSWORD
+   attr_accessor :name, :question_text, :question_ideas
 end
 </code></pre>
 
