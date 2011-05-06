@@ -6,7 +6,7 @@ Want to help All Our Ideas?  We have several open problems, and solving these wo
 
 ### Adding new API calls
 1. create API call to calculate median number of responses per session where there is a response
-2. create API call to calculate number of votes per active uploaded items [This gives us a measure of the ratio of the two types of participation: 1) uploading & 2) voting]
+2. create API call to calculate number of votes per active uploaded items [This gives us a measure of the ratio of the two types of participation: uploading & voting]
 3. create API call to calculate the percentage of session that upload an idea
 4. create API call to calculate the amount of intranstivity in the votes in a single session
 
