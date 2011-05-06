@@ -1,6 +1,6 @@
 # Contributing
 
-Want to help All Our Ideas?  We have several open problems that we think are good tasks for someone who wants to contribute.  We've split them into easier tasks and harder tasks, and we recommend trying an easier task first.  
+Want to help All Our Ideas?  We have several open problems, and solving these would really help us and all of the All Our Ideas users.  We've split things up into easier tasks and harder tasks, and we recommend trying an easier task first.  Of course, you should let us know if you have any questions about any of these tasks.
 
 ## Easier Tasks
 
@@ -19,8 +19,6 @@ These tasks will involve working with the pairwise-api repository.  Here are the
 * add tests for controller action
 
 See this commit for an example that created a new API call: [[https://github.com/allourideas/pairwise-api/commit/1a096cc]]
-
-Of course you can let us know if you have any questions about any of these tasks.
 
 ### Research new map widget for displaying data
 
