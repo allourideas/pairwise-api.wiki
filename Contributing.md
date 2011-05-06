@@ -6,7 +6,9 @@ Want to help All Our Ideas?  We have several open problems that we think are goo
 
 ### Adding new API calls
 1. create API call to calculate median number of responses per session where there is a response
-2. create API call to calculate number of voters per active uploaded items
+2. create API call to calculate number of votes per active uploaded items [This gives us a measure of the ratio of the two types of participation: 1) uploading & 2) voting]
+3. create API call to calculate the percentage of session that upload an idea
+4. create API call to calculate the amount of intranstivity in the votes in a single session
 
 These tasks will involve working with the pairwise-api repository.  Here are the general steps required for completing one of these tasks:
 
