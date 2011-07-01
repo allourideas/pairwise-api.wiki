@@ -8,8 +8,8 @@ Want to help All Our Ideas?  We have several open problems, and solving these wo
 1. create API call to calculate median number of responses per session where there is a response
 2. create API call to calculate number of votes per active uploaded items [This gives us a measure of the ratio of the two types of participation: uploading & voting]
 3. create API call to calculate the percentage of session that upload an idea
-4. create API call to calculate the amount of intranstivity in the votes in a single session
-5. create API call to see if a newly uploaded idea is a duplicate of (or is textually similar to) an idea that has already been included
+4. create API call to calculate the amount of intranstivity (see: http://en.wikipedia.org/wiki/Intransitivity) in the votes in a single session
+5. create API call that accepts a string and checks if the string is a duplicate of (or is textually similar to) an idea that has already been included
 
 These tasks will involve working with the pairwise-api repository.  Here are the general steps required for completing one of these tasks:
 
