@@ -6,7 +6,7 @@ Want to help All Our Ideas?  We have several open problems, and solving these wo
 
 ### Adding new API calls
 
-See all issues labeled API. (Have to label the issues.)
+See all issues labeled API. `(Have to label the issues.)`
 
 These tasks will involve working with the pairwise-api repository.  Here are the general steps required for completing one of these tasks:
 
