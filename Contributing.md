@@ -5,11 +5,8 @@ Want to help All Our Ideas?  We have several open problems, and solving these wo
 ## Easier Tasks
 
 ### Adding new API calls
-1. create API call to calculate median number of responses per session where there is a response
-2. create API call to calculate number of votes per active uploaded items [This gives us a measure of the ratio of the two types of participation: uploading & voting]
-3. create API call to calculate the percentage of session that upload an idea
-4. create API call to calculate the amount of intranstivity (see: http://en.wikipedia.org/wiki/Intransitivity) in the votes in a single session
-5. create API call that accepts a string and checks if the string is a duplicate of (or is textually similar to) an idea that has already been included
+
+Link to all issues labeled API.
 
 These tasks will involve working with the pairwise-api repository.  Here are the general steps required for completing one of these tasks:
 
@@ -33,4 +30,4 @@ See [[http://blog.allourideas.org/post/5137327337/languages-and-all-our-ideas]] 
 
 ### Refactoring 
 
-It might be possible to speed up some of our current API functions.  If so, please let us know or even better try it yourself.
+[It might be possible to speed up some of our current API functions.](https://github.com/allourideas/pairwise-api/issues/7)  If so, please let us know or even better try it yourself.
