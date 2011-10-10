@@ -6,9 +6,7 @@ Want to help All Our Ideas?  We have several open problems, and solving these wo
 
 ### Adding new API calls
 
-See all issues labeled API. (Have to label the issues.)
-
-These tasks will involve working with the pairwise-api repository.  Here are the general steps required for completing one of these tasks:
+These [tasks](https://github.com/allourideas/pairwise-api/issues?labels=features&sort=created&direction=desc&state=open&page=1) will involve working with the pairwise-api repository.  Here are the general steps required for completing one of these tasks:
 
 * add methods to the proper models that will get us the data we're looking for
 * add tests for new model methods
