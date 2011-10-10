@@ -18,7 +18,7 @@ See this commit for an example that created a new API call: [[https://github.com
 
 ### Research new map widget for displaying data
 
-We're currently using [[http://code.google.com/apis/chart/interactive/docs/gallery/geomap.html]] to power some maps on our results page (e.g., World map of all votes).  However, we'd like to use something a bit more interactive that allows zooming.  We'd like you to research available widget does the current abilities and a [new ability to zoom into the maps](https://github.com/allourideas/pairwise-api/issues/9).  Also, it would be good to verify that the new widget can be easily integrated into our current setup.  You can view our current implementation here: [[https://github.com/allourideas/allourideas.org/blob/master/app/views/questions/voter_map.html.erb]]
+We're currently using [[http://code.google.com/apis/chart/interactive/docs/gallery/geomap.html]] to power some maps on our results page (Like the world map of all votes).  However, we'd like to use something a bit more interactive that allows zooming.  We'd like you to research any available widgets to add a [new ability to zoom into the maps](https://github.com/allourideas/pairwise-api/issues/9).  Also, it would be good to verify that the new widget can be easily integrated into our current setup.  You can view our current implementation here: [[https://github.com/allourideas/allourideas.org/blob/master/app/views/questions/voter_map.html.erb]]
 
 ### [Translate the voter-facing portions of the website into a new language](https://github.com/allourideas/pairwise-api/issues/8)
 
