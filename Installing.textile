@@ -1,4 +1,5 @@
 h2. Note
+
 We heard of problems installing this on OSX Lion.  We are currently investigating.  Please drop us a line if you've had this problem too, or if you were able to install of Lion successfully.  Thanks.
 
 h2. Requirements
