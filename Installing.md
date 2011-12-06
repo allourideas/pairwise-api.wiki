@@ -1,3 +1,5 @@
+Note: we've recently heard reports of problem installing this on OSX Lion.  We are currently investigation.  Please let us know if you've had problems with this as well and if you were able to solve them.  Thanks.
+
 h2. Requirements
 * ruby >= 1.8.7
 * RubyGems >= 1.3.7
