@@ -3,8 +3,8 @@ h2. Note
 We heard of problems installing this on OSX Lion.  We are currently investigating.  Please drop us a line if you've had this problem too, or if you were able to install of Lion successfully.  Thanks.
 
 h2. Requirements
-* ruby >= 1.8.7
-* RubyGems >= 1.3.7
+* ruby 1.8.7
+* RubyGems 1.3.7
 * rails 2.3.5
 * rake
 * GeoIP-devel - development headers for GeoIP a C library
