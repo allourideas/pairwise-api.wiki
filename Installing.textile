@@ -1,6 +1,6 @@
 h2. Mac OS X Lion
 
-The libxml-ruby version (0.9.7) required in allourideas can case hard to diagnose Segmentation fault errors. The temporary fix is to use a more recent release. (1.1.2 seems to work fine).
+The libxml-ruby version (0.9.7) required in allourideas can cause hard to diagnose Segmentation fault errors. The temporary fix is to use a more recent release. (1.1.2 seems to work fine).
 
 h2. Requirements
 * ruby 1.8.7
