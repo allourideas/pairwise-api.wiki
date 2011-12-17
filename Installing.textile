@@ -44,7 +44,7 @@ h2. Set up the GeoLite City database
 
 Download the file here: (click on "Download the latest GeoLite City Binary Format")
 
-http://www.maxmind.com/app/geolitecity 
+"http://www.maxmind.com/app/geolitecity":http://www.maxmind.com/app/geolitecity 
 
 Decompress the file and put it in /allourideas2/db/
 
