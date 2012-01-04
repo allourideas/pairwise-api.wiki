@@ -7,6 +7,7 @@
 ** *direction:* required, string = "left" | "right": The direction of the winning choice
 ** *appearance_lookup:* optional, string: ID of the prompt's appearance (if it was generated using :with_appearance)
 ** *time_viewed:* optional, int: Number of miliseconds between appearance and vote
+** *force_invalid_vote:* optional, boolean: force this vote to be considered invalid. *NOTE: this is not yet available in the public API, but is available in the current pairwise code.*
 * *next_prompt:* optional, hash: Request the next prompt to be returned immediately
 ** *visitor_identifier:* optional, string: Identifier of voter
 ** *with_appearance:* optional, bool: Whether request should generate a new appearance
