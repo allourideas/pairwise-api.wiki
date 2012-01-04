@@ -50,4 +50,4 @@ bc. <?xml version="1.0" encoding="UTF-8"?>
 
 *Notes:*
 * Silently ignores :with_appearance if :visitor_identifier not present
-* See skip
+* See [[prompts-skip]]
