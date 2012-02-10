@@ -1,12 +1,6 @@
-h2. Mac OS X Lion
-
-The libxml-ruby version (0.9.7) required in allourideas can cause hard to diagnose Segmentation fault errors. The temporary fix is to use a more recent release. (1.1.2 seems to work fine).
-
 h2. Requirements
 * ruby 1.8.7
-* RubyGems 1.3.7
-* rails 2.3.5
-* rake
+* bundler 1.0.21
 * GeoIP-devel - development headers for GeoIP a C library
 * redis 2.0.X (once installed simply run the redis-server executeable)
 * mysql-devel
@@ -20,25 +14,13 @@ Theoretically, all you should have to do is to do
 <pre>
 <code>
 cd allourideas.org
-(sudo) rake gems:install
+bundle install --path vendor/ --binstubs
 cd ../pairwise-api
-(sudo) rake gems:install
+bundle install --path vendor/ --binstubs
 </code>
 </pre>
 
 Some gems may require that native extensions be built.  These native extensions may require you to install additional libraries.  I've tried to enumerate them above in the requirements  (e.g., GeoIP-devel, mysql-devel, etc.).
-
-You may first have to install the redis-store and fastercsv gems manually. Try
-
-sudo gem install redis-store fastercsv
-
-Then try the rake gems:install command again. If you get another error 
-saying "no such file to load -- dist_redis," try
-
-<code>sudo gem install ezmobius-redis-rb --source http://gems.github.com --version 0.1</code>
-
-and then use the rake gems:install command again.
-
 
 h2. Set up the GeoLite City database
 
@@ -57,7 +39,7 @@ host: localhost
 user: root
 password: my_password
 
-Create the database with <code>rake db:create</code> and then <code>rake db:schema:load</code>.
+Create the database with <code>./bin/rake db:create</code> and then <code>./bin/rake db:schema:load</code>.
 
 Repeat these steps for config/database.yml in the pairwise-api directory.
 
@@ -70,7 +52,7 @@ listening on 3000 . You can do that by doing:
 <pre>
 <code>
 cd allourideas.org
-./script/server -p 3001
+bundle exec ./script/server -p 3001
 </code>
 </pre>
 
@@ -78,7 +60,7 @@ cd allourideas.org
 <pre>
 <code>
 cd pairwise-api
-./script/server -p 3000
+bundle exec ./script/server -p 3000
 </code>
 </pre>
 
@@ -92,26 +74,12 @@ question, it will probably error out.
 h2. Create an authorized 'allourideas' user on the pairwise site.
 
 Since the pairwise api server authenticates each request we make to
-it, we'll need to create an allourideas user on the pairwise site. 
+it, we'll need to create an allourideas user and photocracy user on the pairwise site. 
 <pre>
 <code>
 cd pairwise-api
-./script/console #launches the rails console
-u = User.create!(:email => 'pairwisetest@dkapadia.com', :password => 'wheatthins', :password_confirmation => "wheatthins")
-u.email_confirmed = true
-u.save!
-</code>
-</pre>
-
-To get photocracy working, you'll need to add another user to the pairwise site.
-
-<pre>
-<code>
-cd pairwise-api
-./script/console #launches the rails console
-u = User.create!(:email => 'photocracytest@dkapadia.com', :password => 'saltines', :password_confirmation => "saltines")
-u.email_confirmed = true
-u.save!
+./bin/rake util:useradd[pairwisetest@dkapadia.com,wheatthins]
+./bin/rake util:useradd[photocracytest@dkapadia.com,saltines]
 </code>
 </pre>
 
@@ -134,16 +102,13 @@ functionality work as expected.
 h1. Setting Up a Testing Environment
 
 h2. Pairwise
-* First, make sure that the database exists <code>RAILS_ENV=test rake db:create</code>
-* Then copy the dev. schema to the testing database <code>rake db:test:prepare</code>
-* Although the rspec gem provides an executable, under debian testing I also needed to install the librspec-ruby package <code>aptitude install librspec-ruby</code>
-* Rspec will complain about a missing source file unless you have this gem <code>gem install rspec-rails</code>.
-* You'll likely need to install a slew of other gems as well.  Attempting to run tests (see below) and viewing the errors will let you know which gems need installing.
-* in your pairwise directory, run <code>spec spec/</code>
+* First, make sure that the database exists <code>RAILS_ENV=test ./bin/rake db:create</code>
+* Then copy the dev. schema to the testing database <code>./bin/rake db:test:prepare</code>
+* To run the tests, in your pairwise directory, run <code>./bin/spec spec/</code>
 
-h2. allourideas
-* Setup test database: <code>RAILS_ENV=test rake db:create; rake db:test:load; rake db:test:prepare</code>
-* Install required gems: <code>RAILS_ENV=test rake gems:install</code>
-* You'll need a pairwise server running on port 4000.  The test pairwise server, should have the authorized user that the tests use (see above for the command to create that).  Check PAIRWISE_USERNAME and PAIRWISE_PASSWORD in config/environments/test.rb to see which user / pass that the tests user.
-* Running tests all: <code>./script/cucumber --no-profile</code>
-* Running a specific feature: <code>./script/cucumber --no-profile --require features --require lib features/photocracy/crossfade_voting.feature</code>
+h2. AllOurIdeas
+* Setup test database: <code>RAILS_ENV=test ./bin/rake db:create; ./bin/rake db:test:load; ./bin/rake db:test:prepare</code>
+* You'll need a pairwise server running on port 4000.  In pairwise directory, <code>bundle exec ./script/server -p 4000</code>.
+* The test pairwise server, should have the authorized user that the tests use (see above for the command to create that).  Check PAIRWISE_USERNAME and PAIRWISE_PASSWORD in config/environments/test.rb to see which user / pass that the tests user.  In pairwise directory, <code>./bin/rake util:useradd[testing@dkapadia.com,wheatthins]</code>
+* Running tests all: <code>./bin/cucumber --no-profile</code>
+* Running a specific feature: <code>./bin/cucumber --no-profile --require features --require lib features/voting/voting.feature</code>
