@@ -1,6 +1,6 @@
 **Pairwise** is the API powering "All Our Ideas":http://www.allourideas.org/, a research project to develop a new form of social data collection that combines the best features of quantitative and qualitative methods. Using the power of the web, we are creating a data collection tool that has the scale, speed, and quantification of a survey while still allowing for new information to "bubble up" from respondents as happens in interviews, participant observation, and focus groups.
 
-The API facilitates the creation of clients that can generate questions, populate them with choices containing arbitrary data, present binary choices to users, and analyze the results.  To begin using the API, first "install the API":https://github.com/allourideas/pairwise-api/wiki/Installing and add a API user to pairwise <code>./bin/rake util:useradd[apiuser@example.com,passwordgoeshere]</code>
+The API facilitates the creation of clients that can generate questions, populate them with choices containing arbitrary data, present binary choices to users, and analyze the results.  To begin using the API, first "install the API":https://github.com/allourideas/pairwise-api/wiki/Installing and add an API user to pairwise <code>./bin/rake util:useradd[apiuser@example.com,passwordgoeshere]</code>
 
 Once you've installed the API there are several ways you can use it.  Each are described below:
 * use a sample API client
