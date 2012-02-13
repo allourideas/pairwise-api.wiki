@@ -1,39 +1,23 @@
 h2. Requirements
 * ruby 1.8.7
 * bundler 1.0.21
-* GeoIP-devel - development headers for GeoIP a C library
 * redis 2.0.X (once installed simply run the redis-server executeable)
 * mysql-devel
-* ImageMagick
 
 h2. Install all the necessary gems
-
-There are a bunch of gems that we depend on to run the server. 
-You should have the redis server running when you try to install the gems.
-Theoretically, all you should have to do is to do
 <pre>
 <code>
-cd allourideas.org
-bundle install --path vendor/ --binstubs
-cd ../pairwise-api
+cd pairwise-api
 bundle install --path vendor/ --binstubs
 </code>
 </pre>
 
-Some gems may require that native extensions be built.  These native extensions may require you to install additional libraries.  I've tried to enumerate them above in the requirements  (e.g., GeoIP-devel, mysql-devel, etc.).
+Some gems may require that native extensions be built.  These native extensions may require you to install additional libraries.  I've tried to enumerate them above in the requirements.
 
-h2. Set up the GeoLite City database
-
-Download the file here: (click on "Download the latest GeoLite City Binary Format")
-
-"http://www.maxmind.com/app/geolitecity":http://www.maxmind.com/app/geolitecity 
-
-Decompress the file and put it in /allourideas2/db/
 
 h2. Set up the mysql database
 
-Open config/database.yml in the allourideas.org directory and edit the file, making sure
-the user (perhaps root) has access. I added the lines: 
+Open <code>config/database.yml</code> and edit the file, making sure the user (perhaps root) has access. I added the lines: 
 
 host: localhost
 user: root
@@ -41,74 +25,16 @@ password: my_password
 
 Create the database with <code>./bin/rake db:create</code> and then <code>./bin/rake db:schema:load</code>.
 
-Repeat these steps for config/database.yml in the pairwise-api directory.
-
-h2. Start up the servers.
-
-To use the AOI website locally, you'll need to start both servers,
-with the frontend code listening on port 3001 and the pairwise server
-listening on 3000 . You can do that by doing:
+h2. Start up the server.
 
 <pre>
 <code>
-cd allourideas.org
-bundle exec ./script/server -p 3001
-</code>
-</pre>
-
-#In a separate terminal
-<pre>
-<code>
-cd pairwise-api
 bundle exec ./script/server -p 3000
 </code>
 </pre>
 
-If the server fails to start, check that all of the gem dependencies
-have been satisfied.
-
-At this point, you should be able to see a rendered version of the
-front page by visiting http://localhost:3001. If you try to create a
-question, it will probably error out.
-
-h2. Create an authorized 'allourideas' user on the pairwise site.
-
-Since the pairwise api server authenticates each request we make to
-it, we'll need to create an allourideas user and photocracy user on the pairwise site. 
-<pre>
-<code>
-cd pairwise-api
-./bin/rake util:useradd[pairwisetest@dkapadia.com,wheatthins]
-./bin/rake util:useradd[photocracytest@dkapadia.com,saltines]
-</code>
-</pre>
-
-h2. Add entry to local hosts file
-
-To trigger photocracy, the code checks for the string "photocracy" in the URL.  What I've done is added an entry to my <code>/etc/hosts</code> file:
-
-<code>
-0.0.0.0 photocracy
-</code>
-
-This allows you to visit http://photocracy:3001/.
-
-At this point, you should be able to navigate to
-http://localhost:3001/questions/new and create your own question. Once
-you've created a question, verify that voting and other site
-functionality work as expected.
-
-
 h1. Setting Up a Testing Environment
 
-h2. Pairwise
 * First, make sure that the database exists <code>RAILS_ENV=test ./bin/rake db:create</code>
 * Then copy the dev. schema to the testing database <code>./bin/rake db:test:prepare</code>
 * To run the tests, in your pairwise directory, run <code>./bin/spec spec/</code>
-
-h2. AllOurIdeas
-* Setup test database: <code>RAILS_ENV=test ./bin/rake db:create; ./bin/rake db:test:load; ./bin/rake db:test:prepare</code>
-* You'll need a pairwise server running on port 4000.  In pairwise directory, <code>bundle exec ./script/server -p 4000</code>.
-* The test pairwise server, should have the authorized user that the tests use (see above for the command to create that).  Check PAIRWISE_USERNAME and PAIRWISE_PASSWORD in config/environments/test.rb to see which user / pass that the tests user.  In pairwise directory, <code>./bin/rake util:useradd[testing@dkapadia.com,wheatthins]</code>
-* Running tests all: <code>./bin/cucumber --no-profile</code>
-* Running a specific feature: <code>./bin/cucumber --no-profile --require features --require lib features/voting/voting.feature</code>
