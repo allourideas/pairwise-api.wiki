@@ -1,6 +1,12 @@
 **Pairwise** is the API powering "All Our Ideas":http://www.allourideas.org/, a research project to develop a new form of social data collection that combines the best features of quantitative and qualitative methods. Using the power of the web, we are creating a data collection tool that has the scale, speed, and quantification of a survey while still allowing for new information to "bubble up" from respondents as happens in interviews, participant observation, and focus groups.
 
-The API facilitates the creation of clients that can generate questions, populate them with choices containing arbitrary data, present binary choices to users, and analyze the results.  To begin using the API, first "create an account.":http://api.allourideas.org/  Once you have received your credentials and followed the link in the confirmation email, you can download a "simple client":http://github.com/allourideas/sample-pairwise-video-client to see an example.
+The API facilitates the creation of clients that can generate questions, populate them with choices containing arbitrary data, present binary choices to users, and analyze the results.  To begin using the API, first "install the API.":https://github.com/allourideas/pairwise-api/wiki/Installing 
+
+Once you've installed the API there are several ways you can use it.  Each are described below:
+* use a sample API client
+* create your own Rails application to act as the client
+* run your own installation of the allourideas.org code 
+* create your own application that issues API requests via the HTTP protocol to the pairwise API.
 
 h2. Launching the Sample Client
 
@@ -35,7 +41,7 @@ You should now be able to access the site in your browser at "http://localhost:3
 
 h2. Getting started with Rails:
 
-The API was written to be used with "ActiveResource":http://api.rubyonrails.org/classes/ActiveResource/Base.html, so creating a client with Rails is very easy.  To get started, simply create the following models inheriting from ActiveResource and enter the credentials for your API account:
+The API was written to be used with "ActiveResource":http://apidock.com/rails/v2.3.8/ActiveResource/Base, so creating a client with Rails is very easy.  To get started, simply create the following models inheriting from ActiveResource and enter the credentials for your API account:
 
 <pre><code>#/app/models/question.rb
 class Question < ActiveResource::Base
@@ -88,12 +94,11 @@ Cast a vote on the retrieved prompt, verifying that it was counted:
 
 Check the complete [[API Documentation]] for a full list of available calls.
 
-h3. Documentation Conventions
+h2. Running allourideas.org Code
 
-Methods and parameters marked 'experimental' are likely to be either broken or removed in the next version of the API.
+Review the "installation documentation":https://github.com/allourideas/allourideas.org/wiki/Installing
 
-
-h2. Authentication
+h2. Issuing API calls via HTTP
 
 Both cookie-based RESTful and HTTP basic authentication are supported at the moment.  Requests should include either the 'Authorization' header with a colon-separated, base-64 encoded user:password pair, or the 'remember-token' cookie set to the 40-character hash provided at login.  Each request should also include a cookie identifying the user's session.
 
