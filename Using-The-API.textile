@@ -13,9 +13,10 @@ h2. Launching the Sample Client
 Make sure you have git installed, then fetch and configure the client.  The following should work for a Debian/Ubuntu system:
 
 <pre><code>$ git clone git://github.com/allourideas/sample-pairwise-video-client.git
+cd sample-pairwise-video-client/
 </code></pre>
 
-Now enter the email address and password of the API user in @sample-pairwise-video-client/config/environments/development.rb@:
+Now enter the email address and password of the API user and pairwise API host in @sample-pairwise-video-client/config/environments/development.rb@:
 
 <pre><code>API_HOST = "http://api.allourideas.org"
 PAIRWISE_USERNAME = "API_USER_EMAIL"
@@ -24,18 +25,11 @@ PAIRWISE_PASSWORD = "API_USER_PASSWORD"
 
 Get all of the dependencies required to use rails and build the gems:
 
-<pre><code>
-(as root / with sudo)
-# aptitude install build-essential ruby ruby-dev rubygems libsqlite3-dev
-# cd /path/to/sample-pairwise-video-client
-# rake gems:install
-</code></pre>
+<pre><code>bundle install --path vendor/</code></pre>
 
 and launch a development server:
 
-<pre><code>(as user)
-$ sample-pairwise-video-client/script/server
-</code></pre>
+<pre><code>bundle exec ./script/server -p 3000</code></pre>
 
 You should now be able to access the site in your browser at "http://localhost:3000".
 
