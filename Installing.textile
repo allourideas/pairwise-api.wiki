@@ -28,7 +28,7 @@ h2. Start up the server.
 <pre><code>bundle exec ./script/server -p 3000
 </code></pre>
 
-h1. Setting Up a Testing Environment
+h2. Setting Up a Testing Environment
 
 * First, make sure that the database exists <code>RAILS_ENV=test ./bin/rake db:create</code>
 * Then copy the dev. schema to the testing database <code>./bin/rake db:test:prepare</code>
