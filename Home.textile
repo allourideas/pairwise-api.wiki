@@ -1,6 +1,6 @@
 Welcome to the pairwise-api wiki!
 
-* [[Using the API]]
-* [[Contributing]]
-* [[API Documentation]]
 * [[Installing]]
+* [[Using the API]]
+* [[API Documentation]]
+* [[Contributing]]
