@@ -1,6 +1,6 @@
 **Pairwise** is the API powering "All Our Ideas":http://www.allourideas.org/, a research project to develop a new form of social data collection that combines the best features of quantitative and qualitative methods. Using the power of the web, we are creating a data collection tool that has the scale, speed, and quantification of a survey while still allowing for new information to "bubble up" from respondents as happens in interviews, participant observation, and focus groups.
 
-The API facilitates the creation of clients that can generate questions, populate them with choices containing arbitrary data, present binary choices to users, and analyze the results.  To begin using the API, first "install the API.":https://github.com/allourideas/pairwise-api/wiki/Installing 
+The API facilitates the creation of clients that can generate questions, populate them with choices containing arbitrary data, present binary choices to users, and analyze the results.  To begin using the API, first "install the API":https://github.com/allourideas/pairwise-api/wiki/Installing and add a API user to pairwise <code>./bin/rake util:useradd[apiuser@example.com,passwordgoeshere]</code>
 
 Once you've installed the API there are several ways you can use it.  Each are described below:
 * use a sample API client
@@ -15,7 +15,7 @@ Make sure you have git installed, then fetch and configure the client.  The foll
 <pre><code>$ git clone git://github.com/allourideas/sample-pairwise-video-client.git
 </code></pre>
 
-Now enter the email address and password you used to create your API account in @sample-pairwise-video-client/config/environments/development.rb@:
+Now enter the email address and password of the API user in @sample-pairwise-video-client/config/environments/development.rb@:
 
 <pre><code>API_HOST = "http://api.allourideas.org"
 PAIRWISE_USERNAME = "API_USER_EMAIL"
@@ -41,7 +41,7 @@ You should now be able to access the site in your browser at "http://localhost:3
 
 h2. Getting started with Rails:
 
-The API was written to be used with "ActiveResource":http://apidock.com/rails/v2.3.8/ActiveResource/Base, so creating a client with Rails is very easy.  To get started, simply create the following models inheriting from ActiveResource and enter the credentials for your API account:
+The API was written to be used with "ActiveResource":http://apidock.com/rails/v2.3.8/ActiveResource/Base, so creating a client with Rails is very easy.  To get started, simply create the following models inheriting from ActiveResource and enter the credentials for your API user:
 
 <pre><code>#/app/models/question.rb
 class Question < ActiveResource::Base
