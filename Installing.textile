@@ -33,3 +33,7 @@ h2. Setting Up a Testing Environment
 * First, make sure that the database exists <code>RAILS_ENV=test ./bin/rake db:create</code>
 * Then copy the dev. schema to the testing database <code>./bin/rake db:test:prepare</code>
 * To run the tests, in your pairwise directory, run <code>./bin/spec spec/</code>
+
+h2. Start Using the API
+
+[[Using The API]]
