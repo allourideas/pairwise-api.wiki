@@ -5,12 +5,10 @@ h2. Requirements
 * mysql-devel
 
 h2. Install all the necessary gems
-<pre>
-<code>
+<pre><code>
 cd pairwise-api
 bundle install --path vendor/ --binstubs
-</code>
-</pre>
+</code></pre>
 
 Some gems may require that native extensions be built.  These native extensions may require you to install additional libraries.  I've tried to enumerate them above in the requirements.
 
