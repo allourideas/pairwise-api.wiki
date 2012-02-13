@@ -5,8 +5,7 @@ h2. Requirements
 * mysql-devel
 
 h2. Install all the necessary gems
-<pre><code>
-cd pairwise-api
+<pre><code>cd pairwise-api
 bundle install --path vendor/ --binstubs
 </code></pre>
 
@@ -17,8 +16,7 @@ h2. Set up the mysql database
 
 Open <code>config/database.yml</code> and edit the file, making sure the user (perhaps root) has access. I added the lines: 
 
-<pre><code>
-host: localhost
+<pre><code>host: localhost
 user: root
 password: my_password
 </pre></code>
@@ -27,8 +25,7 @@ Create the database with <code>./bin/rake db:create</code> and then <code>./bin/
 
 h2. Start up the server.
 
-<pre><code>
-bundle exec ./script/server -p 3000
+<pre><code>bundle exec ./script/server -p 3000
 </code></pre>
 
 h1. Setting Up a Testing Environment
