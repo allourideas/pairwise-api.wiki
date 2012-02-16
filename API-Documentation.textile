@@ -18,6 +18,7 @@ h3. A _question_ refers to an entire idea marketplace.  For example, when someon
 * [[questions/update]]
 * [[questions/all_object_info_totals_by_date]]
 * [[questions/object_info_totals_by_date]]
+* [[questions/vote_rate]] (>= v3.0.1)
 
 h2. Choices
 
