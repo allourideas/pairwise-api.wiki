@@ -1,3 +1,4 @@
+**Version:** >= 3.0.1  
 **Description:** Gets the vote_rate for this question.  The vote rate is defined as the number of sessions with at least one vote divided by total number of sessions.  
 **Format:** xml  
 **URL:** `GET /questions/#{question_id}/vote_rate.xml`  
