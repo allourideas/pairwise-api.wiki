@@ -1,0 +1,13 @@
+**Version:** >= 3.0.1  
+**Description:** Gets the median responses per session.  A response can be a vote or a skip.
+**Format:** xml  
+**URL:** `GET /questions/#{question_id}/median_responses_per_session.xml`  
+**Parameters:** none  
+**Returns:** median
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<hash>
+  <median type="float">1.5</median>
+</hash>
+```
