@@ -21,6 +21,8 @@ h3. A _question_ refers to an entire idea marketplace.  For example, when someon
 * [[questions/vote_rate]] (>= v3.0.1)
 * [[questions/upload_to_participation_ratio|Questions-upload-to-participation-ratio]] (>= v3.0.1)
 * [[questions/median_responses_per_session|question-median-responses-per-session]] (>= v3.0.1)
+* [[questions/votes_per_uploaded_choice|question-votes-per-uploaded-choice]] (>= v3.0.1)
+
 
 h2. Choices
 
