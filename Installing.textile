@@ -34,6 +34,10 @@ h2. Setting Up a Testing Environment
 * Then copy the dev. schema to the testing database <code>./bin/rake db:test:prepare</code>
 * To run the tests, in your pairwise directory, run <code>./bin/spec spec/</code>
 
+h2. Start DelayedJob Workers
+
+For proper working of catchup algorithm, you'll need to have some delayed_job workers.  For development one can start them with <code>./bin/rake jobs:work</code> This worker is also needed if you're using in export results as CSV feature in association with the All Our Ideas code.
+
 h2. Start Using the API
 
 [[Using The API]]
