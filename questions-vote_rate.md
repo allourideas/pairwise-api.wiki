@@ -11,3 +11,11 @@
   <voterate type="float">0.487632508833922</voterate>
 </hash>
 ```
+
+If there are no sessions it will return a nil value:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<hash>
+  <voterate nil="true"></voterate>
+</hash>
+```
