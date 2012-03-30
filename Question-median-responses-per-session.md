@@ -11,3 +11,13 @@
   <median type="float">1.5</median>
 </hash>
 ```
+
+If there are no sessions returns nil value:
+If there are no sessions:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<hash>
+  <median nil="true"></median>
+</hash>
+```
