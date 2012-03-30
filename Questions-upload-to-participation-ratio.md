@@ -11,3 +11,11 @@
   <uploadparticipationratio type="float">0.487632508833922</uploadparticipationratio>
 </hash>
 ```
+
+If there are no sessions with active participation it will return a nil value:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<hash>
+  <uploadparticipationratio nil="true"></uploadparticipationratio>
+</hash>
+```
