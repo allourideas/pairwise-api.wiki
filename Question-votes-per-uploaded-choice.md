@@ -13,3 +13,12 @@
   <value type="float">13.7317073170732</value>
 </hash>
 ```
+
+If there are no sessions:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<hash>
+  <value nil="true"></value>
+</hash>
+```
