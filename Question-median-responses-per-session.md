@@ -1,5 +1,5 @@
 **Version:** >= 3.0.1  
-**Description:** Gets the median responses per session.  A response can be a vote or a skip. The range of possible values is from 0 - ∞
+**Description:** Gets the median responses per session.  A response can be a vote or a skip. The range of possible values is from 0 - ∞  
 **Format:** xml  
 **URL:** `GET /questions/#{question_id}/median_responses_per_session.xml`  
 **Parameters:** none  
