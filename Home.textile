@@ -4,4 +4,4 @@ Welcome to the pairwise-api wiki!
 * [[Using the API]]
 * [[API Documentation]]
 * [[Contributing]]
-* [[Open source projects using the API]]
+* [[Open source projects using pairwise-api]]
