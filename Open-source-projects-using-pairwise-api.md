@@ -2,7 +2,7 @@ Here are some open source projects that have used the pairwise-api:
 
 ## Governador Pergunta (The Governor Asks)
 
-Code:
+Code (AGPL):
 * http://git.gabinetedigital.rs.gov.br/web
 
 Information: 
