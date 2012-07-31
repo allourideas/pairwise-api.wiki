@@ -1,4 +1,4 @@
-Here are some open source projects that have used the pairwise-api:
+Here are some open source projects that have used the pairwise-api.  If you have a project you would like listed here please send us an email: info at allourideas dot org.
 
 ## Governador Pergunta (The Governor Asks)
 
