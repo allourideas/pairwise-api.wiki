@@ -1,7 +1,8 @@
 *Description:* Get a chioce object
 *Format:* XML
 *URL:* GET /questions/7/choices/15.xml
-*Parameters:* _none_
+*Parameters:*
+* *version:* optional, string = "all": Sends all versions of the question inside versions array
 
 *Returns:*
  Choice object
