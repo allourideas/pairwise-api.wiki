@@ -7,6 +7,7 @@
 * *with_appearance:* optional, bool: Return question with extra attr ":appearance_id", specifies appearance id of selected next prompt
 * *with_visitor_stats:* optional, bool: Add integer fields ":visitor_votes" and ":visitor_ideas", which specify statistics about selected question
 * *algorithm:* optional, string = "catchup" <experimental>: Select which algorithm to use for picking next prompt
+* *version:* optional, string = "all": Adds all versions of the question inside versions array
 
 *Returns:*
 Question object with optional extra fields.
