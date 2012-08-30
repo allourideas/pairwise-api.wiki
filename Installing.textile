@@ -8,6 +8,7 @@ These are the versions of software that we are currently using so we know the co
 * mysql-devel
 
 h2. Install all the necessary gems
+
 <pre><code>cd pairwise-api
 bundle install --path vendor/ --binstubs --local
 </code></pre>
