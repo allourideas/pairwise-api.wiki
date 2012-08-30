@@ -5,7 +5,9 @@ These are the versions of software that we are currently using so we know the co
 * rubygems
 * bundler 1.1.5
 * redis 2.0.X (once installed simply run the redis-server executeable)
-* mysql-devel
+
+Redhat-based distros
+<pre><code>sudo yum install -y ruby-devel make gcc mysql-libs ruby-mysql mysql-devel mysql libxml2-devel libxslt-devel</code></pre>
 
 h2. Install all the necessary gems
 
