@@ -8,7 +8,7 @@ These are the versions of software that we are currently using so we know the co
 
 h3. RedHat-based distros
 
-<pre><code>sudo yum install -y ruby-devel make gcc mysql-libs ruby-mysql mysql-devel mysql libxml2-devel libxslt-devel</code></pre>
+<pre><code>sudo yum install -y ruby-devel make gcc mysql-libs mysql-devel mysql libxml2-devel libxslt-devel</code></pre>
 
 h2. Install all the necessary gems
 
