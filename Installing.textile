@@ -8,7 +8,7 @@ These are the versions of software that we are currently using so we know the co
 
 h3. RedHat-based distros (CentOS, Amazon Linux, Scientific Linux, etc.)
 
-<pre><code>sudo yum install -y ruby-devel make gcc mysql-libs mysql-devel mysql libxml2-devel libxslt-devel</code></pre>
+<pre><code>sudo yum install -y ruby-devel rubygem-bundler make gcc mysql-libs mysql-devel mysql libxml2-devel libxslt-devel</code></pre>
 
 h3. Debian-based distros (Ubuntu, etc.)
 
