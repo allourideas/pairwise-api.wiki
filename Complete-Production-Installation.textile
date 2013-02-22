@@ -16,7 +16,7 @@ Create the database with <code>RAILS_ENV=production ./bin/rake db:create</code> 
 
 h2. Install and start the server
 
-Install apache or nginx through your operating system's package manager. We recommend using "Phusion Passenger":https://www.phusionpassenger.com/download#open_source with either "Apache":http://www.modrails.com/documentation/Users%20guide%20Apache.html or "nginx":http://www.modrails.com/documentation/Users%20guide%20Nginx.html. You'll need to configure nginx or Apache with a host that'll serve the pairwise site.
+Install apache or nginx through your operating system's package manager. We recommend using "Phusion Passenger":https://www.phusionpassenger.com/download#open_source with either "Apache":http://www.modrails.com/documentation/Users%20guide%20Apache.html or "nginx":http://www.modrails.com/documentation/Users%20guide%20Nginx.html. You'll need to configure nginx or Apache with a host that'll serve the pairwise site. The specifics of how you do that will depend on your particular needs.
 
 h2. Start DelayedJob Workers
 
