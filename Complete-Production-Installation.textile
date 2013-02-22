@@ -4,7 +4,7 @@ h2. Set up the mysql database
 
 Open <code>config/database.yml</code> and add a production block in the file, adding the appropriate database, host, username, and password for accessing the MySQL server. The production block should look something like this: 
 
-<pre><code>production: &test
+<pre><code>production:
   <<: *default
   database: pairwise_production
   host: localhost
@@ -20,4 +20,4 @@ Install apache or nginx through your operating system's package manager. We reco
 
 h2. Start DelayedJob Workers
 
-For proper working of catchup algorithm, you'll need to have some delayed_job workers. This worker is also needed if you're using the feature that allows you to export results as CSV in association with the All Our Ideas code. <code>./script/delayed_job start</code>
+For proper working of catchup algorithm, you'll need to have some delayed_job workers. This worker is also needed if you're using the feature that allows you to export results as CSV in association with the All Our Ideas code. <code>RAILS_ENV=production ./script/delayed_job start</code>
