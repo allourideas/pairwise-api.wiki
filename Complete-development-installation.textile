@@ -1,0 +1,27 @@
+
+h2. Set up the mysql database
+
+Open <code>config/database.yml</code> and edit the file, making sure the user (perhaps root) has access. I added the lines: 
+
+<pre><code>host: localhost
+username: root
+password: my_password
+</pre></code>
+
+Create the database with <code>./bin/rake db:create</code> and then <code>./bin/rake db:schema:load</code>.
+
+h2. Start up the server.
+
+<pre><code>bundle exec ruby ./script/server -p 3000</code></pre>
+
+h2. Setting Up a Testing Environment
+
+* First, make sure that the database exists <code>RAILS_ENV=test ./bin/rake db:create</code>
+* Then make sure the schema is loaded <code>RAILS_ENV=test ./bin/rake db:schema:load</code>
+* Then copy the dev. schema to the testing database <code>./bin/rake db:test:prepare</code>
+* Make sure you have redis-server running as noted in the Requirements section
+* To run the tests, in your pairwise directory, run <code>./bin/spec spec/</code>
+
+h2. Start DelayedJob Workers
+
+For proper working of catchup algorithm, you'll need to have some delayed_job workers.  For development one can start them with <code>./bin/rake jobs:work</code> This worker is also needed if you're using the feature that allows you to export results as CSV in association with the All Our Ideas code.
