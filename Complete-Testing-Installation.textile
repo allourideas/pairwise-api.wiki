@@ -1,6 +1,6 @@
 If you haven't completed the [[Installing]] instructions do, complete those first.
 
-Open <code>config/database.yml</code> and edit the test block in the file, adding the appropriate host, username, and password for accessing the MySQL server. The development block should look something like this: 
+Open <code>config/database.yml</code> and edit the test block in the file, adding the appropriate host, username, and password for accessing the MySQL server. The test block should look something like this: 
 
 <pre><code>test: &test
   <<: *default
