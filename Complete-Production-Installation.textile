@@ -20,4 +20,4 @@ Install apache or nginx through your operating system's package manager. We reco
 
 h2. Start DelayedJob Workers
 
-For proper working of catchup algorithm, you'll need to have some delayed_job workers. This worker is also needed if you're using the feature that allows you to export results as CSV in association with the All Our Ideas code. <code>RAILS_ENV=production ./script/delayed_job start</code>
+For proper working of catchup algorithm, you'll need to have some delayed_job workers. This worker is also needed if you're using the feature that allows you to export results as CSV in association with the All Our Ideas code. <code>RAILS_ENV=production bundle exec ./script/delayed_job start</code>
