@@ -2,7 +2,7 @@ h2. Requirements
 
 These are the versions of software that we are currently using so we know the code works with these version.  It might work with earlier or later versions as well, but we haven't tested those.
 * git
-* ruby 1.8.7
+* ruby 1.9.3
 * rubygems
 * bundler 1.1.5
 * redis 2.4.X (after installation you can simply run redis-server or setup the proper startup scripts that come with redis for your operating system, so that it starts on server restart)
