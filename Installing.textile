@@ -13,7 +13,7 @@ h3. RedHat-based distros (CentOS, Amazon Linux, Scientific Linux, etc.)
 
 h3. Debian-based distros (Ubuntu, etc.)
 
-<pre><code>sudo apt-get install -y ruby-dev libmysqlclient-dev libxslt1-dev libxml2-dev</code></pre>
+<pre><code>sudo apt-get install -y ruby-dev libmysqlclient-dev libxslt1-dev libxml2-dev bundler</code></pre>
 
 h2. Download code
 
