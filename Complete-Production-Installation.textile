@@ -18,6 +18,8 @@ h2. Install and start the server
 
 Install apache or nginx through your operating system's package manager. We recommend using "Phusion Passenger":https://www.phusionpassenger.com/download#open_source with either "Apache":http://www.modrails.com/documentation/Users%20guide%20Apache.html or "nginx":http://www.modrails.com/documentation/Users%20guide%20Nginx.html. You'll need to configure nginx or Apache with a host that'll serve the pairwise site. The specifics of how you do that will depend on your particular needs.
 
+The application occasionally needs to write to the <code>public/</code> directory, so the user that runs the application server (e.g., Passenger) should be able to write to the directories and files within the <code>public/</code> directory.
+
 h2. Start DelayedJob Workers
 
 For proper working of catchup algorithm, you'll need to have some delayed_job workers. This worker is also needed if you're using the feature that allows you to export results as CSV in association with the All Our Ideas code. <code>RAILS_ENV=production bundle exec ./script/delayed_job start</code>
