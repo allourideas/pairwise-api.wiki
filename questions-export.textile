@@ -3,7 +3,7 @@
 *URL:*  POST /questions/2010/export?type=votes&key=123abc
 *Parameters:*
 * *type:* required, string = "votes" || "ideas" || "non_votes": Indicates what type of data to export
-* *key:* required, string: unique key for this CSV export request. The data can later be requested via this key.
+* *key:* required, string: unique key for this CSV export request. The data can later be requested by calling the [[exports/show]] method with this key.
 
 *Returns:*
 Text indicating success or failure
