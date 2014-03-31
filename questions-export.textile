@@ -1,18 +1,15 @@
 *Description:* Request server to generate CSV file for export to be retained for 3 days
 *Format:* text
-*URL:*  POST /questions/2010/export?type=votes&response_type=redis&redis_key=123abc
+*URL:*  POST /questions/2010/export?type=votes&key=123abc
 *Parameters:*
 * *type:* required, string = "votes" || "ideas" || "non_votes": Indicates what type of data to export
-* *response_type:* required, string = "redis": Response type, only "redis" is currently supported
-* *redis_key:* required, string: Redis key at which to store the filename of generated CSV
+* *key:* required, string: unique key for this CSV export request. The data can later be requested via this key.
 
 *Returns:*
 Text indicating success or failure
 
-bc. "Error! The only export type supported currently is local through redis!"
+bc. "Error! Specify a key for the export"
 "Error! Specify a type of export"
-"Ok! Please wait for the response (as specified by your response_type)"
+"Ok! Please wait for the response"
 
-*Notes:*
-* Why does this return plain text?
-* Seems like export path is hardcoded in question.rb (who cares)
+The server will generate the CSV data in a background process after responding to the request. The API client can poll for the availability of the data via [[exports/show]] API method.
