@@ -4,4 +4,4 @@
 *Parameters:* none
 *Returns:* CSV file as string if an export associated with the unique key exists. If export does not exist, this methods returns a 404.
 
-See [[questions/export]] for how to request an export to be created and associated it with a given key.
+See [[questions/export]] for how to request an export to be created and associated with a given key.
