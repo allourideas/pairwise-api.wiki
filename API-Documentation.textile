@@ -40,6 +40,14 @@ h3. A _visitor_ is someone who visits a _question_.
 
 * [[visitors/index]]
 
+
+h2. Exports
+
+h3. An _export_ is CSV data export of the votes, non-votes, or ideas of a question.
+
+* [[exports/show]]
+* [[questions/export]]
+
 h2. Densities
 
 h3. These produces graphs about the patterns of prompts that have been voted on.  These are experimental and you probably don't want to use them now.
