@@ -8,6 +8,7 @@
 ** *appearance_lookup:* optional, string: ID of the prompt's appearance (if it was generated using :with_appearance)
 ** *time_viewed:* optional, int: Number of miliseconds between appearance and vote
 ** *force_invalid_vote:* optional, boolean: force this vote to be considered invalid.
+** *tracking:* optional, mixed: arbitrary data that will get serialized to the database for this vote
 * *next_prompt:* optional, hash: Request the next prompt to be returned immediately
 ** *visitor_identifier:* optional, string: Identifier of voter
 ** *with_appearance:* optional, bool: Whether request should generate a new appearance
