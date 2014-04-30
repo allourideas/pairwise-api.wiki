@@ -8,9 +8,16 @@
 Hash of date/integer pairs
 
 bc. <?xml version="1.0" encoding="UTF-8"?>
-<hash>
-  <2010-07-02 type="integer">10</2010-07-02>
-</hash>
+<records type="array">
+  <record>
+    <date type="date">2010-11-11</date>
+    <count type="integer">4</count>
+  </record>
+  <record>
+    <date type="date">2010-11-30</date>
+    <count type="integer">2</count>
+  </record>
+</records>
 
 *Notes:*
 * Missing template errors when object_type not provided
