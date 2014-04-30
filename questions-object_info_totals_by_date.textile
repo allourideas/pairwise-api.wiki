@@ -5,12 +5,19 @@
 * *object_type:* required, string = "votes" | "skips" | "user_submitted_ideas" | "user_sessions" | "appearances_by_creation_date": Indicates what type of event to count
 
 *Returns:*
-Hash of date / integer pairs
+Array of date and count pairs
 
 bc. <?xml version="1.0" encoding="UTF-8"?>
-<hash>
-  <2010-07-02 type="integer">10</2010-07-02>
-</hash>
+<records type="array">
+  <record>
+    <date type="date">2010-10-29</date>
+    <count type="integer">1</count>
+  </record>
+  <record>
+    <date type="date">2010-11-11</date>
+    <count type="integer">3</count>
+  </record>
+</records>
 
 *Notes:*
 * Nil object error when object_type not provided
