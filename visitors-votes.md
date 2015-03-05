@@ -2,7 +2,7 @@
 
 **Format:** JSON
 
-**URL:** GET /visitors/guest/votes.xml?question_id=1
+**URL:** GET /visitors/guest/votes.json?question_id=1
 
 **Parameters:**
 
@@ -28,4 +28,4 @@
 ```
 
 *Notes:*
-* headers sent to this request are xml, but content are json
+* none
