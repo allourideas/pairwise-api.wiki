@@ -39,7 +39,7 @@ h2. Visitors
 h3. A _visitor_ is someone who visits a _question_.
 
 * [[visitors/index]]
-
+* [[visitors/votes]]
 
 h2. Exports
 
