@@ -22,6 +22,6 @@ h2. Start up the server.
 
 h2. Start DelayedJob Workers
 
-For proper working of catchup algorithm, you'll need to have some delayed_job workers. This worker is also needed if you're using the feature that allows you to export results as CSV in association with the All Our Ideas code.
+For proper working of catchup algorithm, you'll need to have some delayed_job workers. This worker is also needed if you're using the feature that allows you to "export results as CSV":https://github.com/allourideas/allourideas.org/wiki/CSV-Data-Exports in association with the All Our Ideas code.
 
 <code>./bin/rake jobs:work</code>
