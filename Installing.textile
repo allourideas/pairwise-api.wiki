@@ -4,7 +4,7 @@ These are the versions of software that we are currently using so we know the co
 * git
 * ruby 1.9.3
 * rubygems 1.8.25
-* bundler 1.1.5
+* bundler 1.1.5 (`gem install bundler -v 1.1.5`)
 * redis 2.4.X (after installation you can simply run redis-server or setup the proper startup scripts that come with redis for your operating system, so that it starts on server restart)
 
 h3. RedHat-based distros (CentOS, Amazon Linux, Scientific Linux, etc.)
