@@ -27,6 +27,11 @@ rbenv install 1.9.3-p551
 rbenv global 1.9.3-p551
 gem install bundler
 rbenv rehash
+wget https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/redis/redis-2.4.18.tar.gz
+tar zxvf redis-2.4.18.tar.gz
+cd redis-2.4.18/
+make
+nohup ./src/redis-server &
 ```
 
 ### Download code
