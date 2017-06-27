@@ -3,9 +3,9 @@
 These are the versions of software that we are currently using so we know the code works with these version.  It might work with earlier or later versions as well, but we haven't tested those.
 * git
 * ruby 1.9.3
-* rubygems 1.8.25
-* bundler 1.1.5 (`gem install bundler -v 1.1.5`)
-* redis 2.4.X (after installation you can simply run redis-server or setup the proper startup scripts that come with redis for your operating system, so that it starts on server restart)
+* rubygems 1.8.x
+* [bundler](http://bundler.io/)
+* [redis](https://redis.io/) 2.4.X (after installation you can simply run redis-server or setup the proper startup scripts that come with redis for your operating system, so that it starts on server restart)
 
 ### RedHat-based distros (CentOS, Amazon Linux, Scientific Linux, etc.)
 
@@ -13,10 +13,20 @@ These are the versions of software that we are currently using so we know the co
 sudo yum install -y git ruby-devel rubygem-bundler make gcc mysql-libs mysql-devel mysql libxml2-devel libxslt-devel
 ```
 
-### Debian-based distros (Ubuntu, etc.)
+### Step-by-step instructions for Ubuntu 16.04 (Xenial Xerus)
 
 ```
-sudo apt-get install -y git ruby-dev libmysqlclient-dev libxslt1-dev libxml2-dev bundler
+sudo apt-get update
+sudo apt-get install -y git build-essential checkinstall git libmysqlclient-dev libxslt1-dev libxml2-dev mysql-server mysql-client
+git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+source ~/.bashrc
+git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
+rbenv install 1.9.3-p551
+rbenv global 1.9.3-p551
+gem install bundler
+rbenv rehash
 ```
 
 ### Download code
