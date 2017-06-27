@@ -28,10 +28,6 @@ git clone git://github.com/allourideas/pairwise-api.git
 ## Install all the necessary gems
 
 ```cd pairwise-api
-rvm use 1.9.3
-rvm rubygems --force latest-1.8
-
-bundle update
 bundle install --path vendor/ --binstubs --local
 ```
 
