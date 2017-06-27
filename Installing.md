@@ -1,4 +1,4 @@
-h2. Requirements
+## Requirements
 
 These are the versions of software that we are currently using so we know the code works with these version.  It might work with earlier or later versions as well, but we haven't tested those.
 * git
@@ -7,31 +7,31 @@ These are the versions of software that we are currently using so we know the co
 * bundler 1.1.5 (`gem install bundler -v 1.1.5`)
 * redis 2.4.X (after installation you can simply run redis-server or setup the proper startup scripts that come with redis for your operating system, so that it starts on server restart)
 
-h3. RedHat-based distros (CentOS, Amazon Linux, Scientific Linux, etc.)
+### RedHat-based distros (CentOS, Amazon Linux, Scientific Linux, etc.)
 
-<pre><code>sudo yum install -y git ruby-devel rubygem-bundler make gcc mysql-libs mysql-devel mysql libxml2-devel libxslt-devel</code></pre>
+`sudo yum install -y git ruby-devel rubygem-bundler make gcc mysql-libs mysql-devel mysql libxml2-devel libxslt-devel`
 
-h3. Debian-based distros (Ubuntu, etc.)
+### Debian-based distros (Ubuntu, etc.)
 
-<pre><code>sudo apt-get install -y git ruby-dev libmysqlclient-dev libxslt1-dev libxml2-dev bundler</code></pre>
+`sudo apt-get install -y git ruby-dev libmysqlclient-dev libxslt1-dev libxml2-dev bundler`
 
-h2. Download code
+### Download code
 
-<pre><code>git clone git://github.com/allourideas/pairwise-api.git</code></pre>
+`git clone git://github.com/allourideas/pairwise-api.git`
 
-h2. Install all the necessary gems
+## Install all the necessary gems
 
-<pre><code>cd pairwise-api
+```cd pairwise-api
 rvm use 1.9.3
 rvm rubygems --force latest-1.8
 
 bundle update
 bundle install --path vendor/ --binstubs --local
-</code></pre>
+```
 
 Some gems may require that native extensions be built.  These native extensions may require you to install additional libraries.  I've tried to enumerate them above in the requirements.
 
-h2. Continue installing for the proper environment
+## Continue installing for the proper environment
 
 To complete your installation, the instructions will vary depending on which environment you're setting up. If you're setting it up to serve more than a single user, you probably want to choose the production environment. Otherwise for development or testing, choose those environments.
 
@@ -39,6 +39,6 @@ To complete your installation, the instructions will vary depending on which env
 * [[Complete Development Installation]]
 * [[Complete Testing Installation]]
 
-h2. Start Using the API
+## Start Using the API
 
 [[Using The API]]
