@@ -9,15 +9,15 @@ These are the versions of software that we are currently using so we know the co
 
 ### RedHat-based distros (CentOS, Amazon Linux, Scientific Linux, etc.)
 
-`sudo yum install -y git ruby-devel rubygem-bundler make gcc mysql-libs mysql-devel mysql libxml2-devel libxslt-devel`
+```sudo yum install -y git ruby-devel rubygem-bundler make gcc mysql-libs mysql-devel mysql libxml2-devel libxslt-devel```
 
 ### Debian-based distros (Ubuntu, etc.)
 
-`sudo apt-get install -y git ruby-dev libmysqlclient-dev libxslt1-dev libxml2-dev bundler`
+```sudo apt-get install -y git ruby-dev libmysqlclient-dev libxslt1-dev libxml2-dev bundler```
 
 ### Download code
 
-`git clone git://github.com/allourideas/pairwise-api.git`
+```git clone git://github.com/allourideas/pairwise-api.git```
 
 ## Install all the necessary gems
 
