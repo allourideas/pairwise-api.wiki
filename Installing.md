@@ -17,7 +17,7 @@ sudo yum install -y git ruby-devel rubygem-bundler make gcc mysql-libs mysql-dev
 
 ```
 sudo apt-get update
-sudo apt-get install -y git build-essential checkinstall git libmysqlclient-dev libxslt1-dev libxml2-dev mysql-server mysql-client
+sudo apt-get install -y git build-essential checkinstall git libmysqlclient-dev libxslt1-dev libxml2-dev mysql-server autoconf automake autotools-dev bison libbison-dev libffi-dev libgdbm-dev libncurses5-dev libreadline6-dev libssl-dev libssl-doc libtinfo-dev libyaml-dev m4mysql-client
 git clone https://github.com/rbenv/rbenv.git ~/.rbenv
 echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
 echo 'eval "$(rbenv init -)"' >> ~/.bashrc
