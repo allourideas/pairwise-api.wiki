@@ -1,6 +1,6 @@
 *Description:* Request server to generate CSV file for export to be retained for 3 days
 *Format:* text
-*URL:*  POST /questions/2010/export?type=votes&key=123abc
+*URL:*  POST /questions/2010/export.csv?type=votes&key=123abc
 *Parameters:*
 * *type:* required, string = "votes" || "ideas" || "non_votes": Indicates what type of data to export
 * *key:* required, string: unique key for this CSV export request. The data can later be requested by calling the [[exports/show]] method with this key.
