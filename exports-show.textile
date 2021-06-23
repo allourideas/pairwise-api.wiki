@@ -1,6 +1,6 @@
 *Description:* Get exported data from pairwise as CSV format
 *Format:* text/csv
-*URL:* GET /exports/#{key}
+*URL:* GET /exports/#{key}.csv
 *Parameters:* none
 *Returns:* CSV file as string if an export associated with the unique key exists. If export does not exist, this methods returns a 404.
 
